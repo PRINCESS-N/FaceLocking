@@ -4,12 +4,12 @@ A CPU-friendly multi-face recognition and tracking system using OpenCV, MediaPip
 
 ## Features
 
-- ✅ **Face Enrollment** - Register new users with multiple samples
-- ✅ **Real-time Multi-face Recognition** - Identify multiple faces simultaneously
-- ✅ **Face Locking** - Identity-based tracking and persistence
-- ✅ **Action Detection** - Detect blinks, smiles, and head movements
-- ✅ **Behavior Logging** - Timeline recording of user actions
-- ✅ **CPU Optimized** - Runs efficiently without GPU requirements
+- **Face Enrollment** - Register new users with multiple samples
+- **Real-time Multi-face Recognition** - Identify multiple faces simultaneously
+- **Face Locking** - Identity-based tracking and persistence
+- **Action Detection** - Detect blinks, smiles, and head movements
+- **Behavior Logging** - Timeline recording of user actions
+- **CPU Optimized** - Runs efficiently without GPU requirements
 
 ## Overview
 
